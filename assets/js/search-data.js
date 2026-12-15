@@ -28,6 +28,9 @@ ninja.data = [{
           section: "News",},{id: "news-pvtsizing-2-0-was-released-as-an-arxiv-preprint",
           title: 'PVTSizing 2.0 was released as an arXiv preprint.',
           description: "",
+          section: "News",},{id: "news-a-103-2-db-dynamic-range-cmos-image-sensor-readout-with-pd-voltage-swing-extension-for-adaptive-exposure-time-hdr-operation-was-accepted-for-publication-in-ieee-tcas-ii",
+          title: 'A 103.2-dB Dynamic-Range CMOS Image Sensor Readout With PD Voltage-Swing Extension for Adaptive...',
+          description: "",
           section: "News",},{
         id: 'social-scholar',
         title: 'Google Scholar',
